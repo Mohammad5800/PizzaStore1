@@ -17,7 +17,14 @@ public class Order {
     }
 
     public BigDecimal getTotal() {
-        return BigDecimal.ZERO;
+
+        BigDecimal total = BigDecimal.ZERO;
+
+        for (OrderItem item : items) {
+            total = total.add(item.getPrice());
+        }
+
+        return total;
     }
 
     public boolean isEmpty() {
