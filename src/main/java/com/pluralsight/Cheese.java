@@ -13,6 +13,35 @@ public class Cheese extends Topping {
 
     @Override
     public BigDecimal getPrice(String size) {
-        return BigDecimal.ZERO;
+
+        BigDecimal price;
+
+        switch (size.toLowerCase()) {
+            case "small":
+                price = new BigDecimal("0.75");
+                if (extra) {
+                    price = price.add(new BigDecimal("0.30"));
+                }
+                break;
+
+            case "medium":
+                price = new BigDecimal("1.50");
+                if (extra) {
+                    price = price.add(new BigDecimal("0.60"));
+                }
+                break;
+
+            case "large":
+                price = new BigDecimal("2.25");
+                if (extra) {
+                    price = price.add(new BigDecimal("0.90"));
+                }
+                break;
+
+            default:
+                price = BigDecimal.ZERO;
+        }
+
+        return price;
     }
 }
