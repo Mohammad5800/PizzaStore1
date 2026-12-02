@@ -13,6 +13,34 @@ public class Meat extends Topping {
 
     @Override
     public BigDecimal getPrice(String size) {
-        return BigDecimal.ZERO;
+
+        BigDecimal price;
+
+        switch (size.toLowerCase()) {
+            case "small":
+                price = new BigDecimal("1.00");
+                if (extra) {
+                    price = price.add(new BigDecimal("0.50"));
+                }
+                break;
+
+            case "medium":
+                price = new BigDecimal("2.00");
+                if (extra) {
+                    price = price.add(new BigDecimal("1.00"));
+                }
+                break;
+
+            case "large":
+                price = new BigDecimal("3.00");
+                if (extra) {
+                    price = price.add(new BigDecimal("1.50"));
+                }
+                break;
+
+            default:
+                price = BigDecimal.ZERO;
+        }
+        return price;
     }
 }
