@@ -206,6 +206,7 @@ public class UserInterface {
         System.out.println("Garlic Knots added!");
     }
 
+
     public void checkout() {
 
         if (order.isEmpty()) {
