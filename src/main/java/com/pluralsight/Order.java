@@ -30,4 +30,11 @@ public class Order {
     public boolean isEmpty() {
         return items.isEmpty();
     }
+
+    @Override
+    public String toString() {
+        return "Order{" +
+                "items=" + items +
+                '}';
+    }
 }
