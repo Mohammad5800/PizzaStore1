@@ -7,25 +7,20 @@ import java.time.format.DateTimeFormatter;
 
 public class ReceiptWriter {
 
-    public void saveReceipt(Order order) {
+    public static void saveReceipt(Order order) {
+        String fileName = "receipts/" +
+        LocalDateTime.now().format(
+                        DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss"))
+                        + ".txt";
 
-        try {
-
-            String fileName =
-                    LocalDateTime.now().format(
-                            DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss"))
-                            + ".txt";
-
-            FileWriter writer = new FileWriter("receipts/" + fileName);
-
+       try (FileWriter writer = new FileWriter(fileName)){
             writer.write("PIZZA-licious Receipt\n");
             writer.write("--------------------\n");
+            writer.write(order.toString());
             writer.write("Total: $" + order.getTotal() + "\n");
 
-            writer.close();
-
         } catch (IOException e) {
-            System.out.println("Error saving receipt.");
+            throw new RuntimeException(e);
         }
 
     }
