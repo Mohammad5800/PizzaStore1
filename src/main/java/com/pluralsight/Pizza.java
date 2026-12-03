@@ -24,6 +24,27 @@ public class Pizza extends OrderItem {
 
     @Override
     public BigDecimal getPrice() {
-        return BigDecimal.ZERO;
+
+        BigDecimal price;
+
+        switch (size.toLowerCase()) {
+            case "small":
+                price = new BigDecimal("8.50");
+                break;
+            case "medium":
+                price = new BigDecimal("12.00");
+                break;
+            case "large":
+                price = new BigDecimal("16.50");
+                break;
+            default:
+                price = BigDecimal.ZERO;
+        }
+
+        for (Topping topping : toppings) {
+            price = price.add(topping.getPrice(size));
+        }
+
+        return price;
     }
 }
