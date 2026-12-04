@@ -11,7 +11,7 @@ PizzaStore1
 
 Class Diagram <img width="1137" height="1131" alt="PizzaStore drawio (3)" src="https://github.com/user-attachments/assets/3844c351-0f74-457f-a9f0-1e533ff553f9" />
 
-Class Diagram <img width="1137" height="1131" alt="PizzaStore drawio (3)" src="https://github.com/user-attachments/assets/7f8cd0cc-0f74-4ab4-a0c4-424b82e2dd42" />
+Class Diagram
 
 
 Features
@@ -72,7 +72,8 @@ GitHub
 Maven
 Object-Oriented Programming (OOP)
 File I/O
-Demo
+Demo <img width="459" height="806" alt="Screenshot 2026-12-04 093643" src="https://github.com/user-attachments/assets/33bb4c39-54e4-4253-9b24-8079f922fb60" />
+
 Main Menu
 Main Menu
 
