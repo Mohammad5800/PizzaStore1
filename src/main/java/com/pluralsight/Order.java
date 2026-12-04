@@ -16,6 +16,14 @@ public class Order {
         items.add(item);
     }
 
+    public List<OrderItem> getItems() {
+        return items;
+    }
+
+    public boolean isEmpty() {
+        return items.isEmpty();
+    }
+
     public BigDecimal getTotal() {
 
         BigDecimal total = BigDecimal.ZERO;
@@ -27,14 +35,20 @@ public class Order {
         return total;
     }
 
-    public boolean isEmpty() {
-        return items.isEmpty();
-    }
-
     @Override
     public String toString() {
-        return "Order{" +
-                "items=" + items +
-                '}';
+
+        StringBuilder sb = new StringBuilder();
+
+        for (OrderItem item : items) {
+
+            sb.append(item.toString());
+            sb.append("\n");
+        }
+
+        sb.append("\nTOTAL: $");
+        sb.append(getTotal());
+
+        return sb.toString();
     }
 }
