@@ -9,8 +9,10 @@ GitHub Repository:
 
 PizzaStore1
 
-Class Diagram
-Class Diagram
+Class Diagram <img width="1137" height="1131" alt="PizzaStore drawio (3)" src="https://github.com/user-attachments/assets/3844c351-0f74-457f-a9f0-1e533ff553f9" />
+
+Class Diagram <img width="1137" height="1131" alt="PizzaStore drawio (3)" src="https://github.com/user-attachments/assets/7f8cd0cc-0f74-4ab4-a0c4-424b82e2dd42" />
+
 
 Features
 Create a new order
