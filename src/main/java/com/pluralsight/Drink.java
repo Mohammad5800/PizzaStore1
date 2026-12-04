@@ -12,6 +12,13 @@ public class Drink extends OrderItem {
         this.flavor = flavor;
     }
 
+    public String getSize() {
+        return size;
+    }
+
+    public String getFlavor() {
+        return flavor;
+    }
 
     public String getSummary() {
         return size + " " + flavor;
@@ -21,14 +28,27 @@ public class Drink extends OrderItem {
     public BigDecimal getPrice() {
 
         switch (size.toLowerCase()) {
+
             case "small":
                 return new BigDecimal("2.00");
+
             case "medium":
                 return new BigDecimal("2.50");
+
             case "large":
                 return new BigDecimal("3.00");
+
             default:
                 return BigDecimal.ZERO;
         }
+    }
+
+    @Override
+    public String toString() {
+
+        return "DRINK\n"
+                + "Size: " + size + "\n"
+                + "Flavor: " + flavor + "\n"
+                + "Price: $" + getPrice() + "\n";
     }
 }

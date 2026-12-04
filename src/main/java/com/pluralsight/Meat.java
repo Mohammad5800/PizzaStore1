@@ -11,12 +11,17 @@ public class Meat extends Topping {
         this.extra = extra;
     }
 
+    public boolean isExtra() {
+        return extra;
+    }
+
     @Override
     public BigDecimal getPrice(String size) {
 
         BigDecimal price;
 
         switch (size.toLowerCase()) {
+
             case "small":
                 price = new BigDecimal("1.00");
                 if (extra) {
@@ -41,6 +46,17 @@ public class Meat extends Topping {
             default:
                 price = BigDecimal.ZERO;
         }
+
         return price;
+    }
+
+    @Override
+    public String toString() {
+
+        if (extra) {
+            return name + " (Extra Meat)";
+        }
+
+        return name;
     }
 }

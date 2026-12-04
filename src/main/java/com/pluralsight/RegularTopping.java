@@ -12,4 +12,9 @@ public class RegularTopping extends Topping {
     public BigDecimal getPrice(String size) {
         return BigDecimal.ZERO;
     }
+
+    @Override
+    public String toString() {
+        return name;
+    }
 }

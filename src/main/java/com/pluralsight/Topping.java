@@ -1,7 +1,5 @@
 package com.pluralsight;
 
-import org.w3c.dom.ls.LSOutput;
-
 import java.math.BigDecimal;
 
 public abstract class Topping {
@@ -15,6 +13,11 @@ public abstract class Topping {
     public abstract BigDecimal getPrice(String size);
 
     public String getName() {
+        return name;
+    }
+
+    @Override
+    public String toString() {
         return name;
     }
 }
